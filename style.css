@@ -19,7 +19,12 @@ h1, h2, h3, h4, h5, h6, .nav-link, .btn { text-transform: none !important; }
 .photo { width: 300px; max-width: 100%; }
 .section-title { margin-top: 75px; }
 .text-justify { text-align: justify; }
-.narrow { max-width: 640px; margin: 0 auto; }
+/* Shiny layout: content in the middle 6 of 12 columns, descriptions in 8 of 12 of that */
+.narrow { margin: 0 auto; }
+@media (min-width: 576px) {
+  .narrow { width: 50%; }
+  .narrow p.text-justify { width: 66.667%; margin-left: auto; margin-right: auto; }
+}
 .bold-note { font-weight: 1000; font-size: 1.1em; margin: 0; }
 
 #map { height: 400px; }
